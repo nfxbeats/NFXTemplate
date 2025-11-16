@@ -1,9 +1,9 @@
-# Name:     FIRE_NFX_V3 
+# Name:     FL Studio MIDI Device Template
 # Author:   Nelson F. Fernandez Jr.
 # License:  MIT License - See LICENSE file for details
 #
 """
-The mainScript class represents the NFX version of the FIRE device.
+The mainScript class represents the NFX version of the device.
 """
 
 

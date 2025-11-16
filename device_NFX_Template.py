@@ -57,7 +57,7 @@ def OnDeInit():
     scriptMain.OnDeInit()
 
 # def OnDisplayZone():
-#     Fire.OnDisplayZone()
+#     scriptMain.OnDisplayZone()
 
 def OnIdle():
     scriptMain.OnIdle()
@@ -72,13 +72,13 @@ def OnRefresh(Flags):
     CallEx(scriptMain.OnRefresh, Flags) 
 
 # def OnUpdateLiveMode(LastTrackNum):
-#     Fire.OnUpdateLiveMode(1, LastTrackNum)
+#     scriptMain.OnUpdateLiveMode(1, LastTrackNum)
 
 def OnUpdateBeatIndicator(Value):
     scriptMain.OnUpdateBeatIndicator(Value)
 
 # def OnProjectLoad(status):
-#     Fire.OnProjectLoad(status)
+#     scriptMain.OnProjectLoad(status)
 
 def OnDoFullRefresh():
     scriptMain.OnDoFullRefresh()
@@ -87,40 +87,40 @@ def OnDirtyChannel(chan, flags):
     scriptMain.OnDirtyChannel(chan, flags)
 
 # def OnSendTempMsg(msg, duration):
-#     Fire.OnSendTempMsg(msg, duration)    
+#     scriptMain.OnSendTempMsg(msg, duration)    
 
 # def OnNoteOn(event):
-#     Fire.OnNoteOn(event)
+#     scriptMain.OnNoteOn(event)
 
 # def OnNoteOff(event):
-#     Fire.OnNoteOff(event)
+#     scriptMain.OnNoteOff(event)
 
 # def OnSysEx(event):
-#     Fire.OnSysEx(event)
+#     scriptMain.OnSysEx(event)
 
 # def OnControlChange(event):
-#     Fire.OnControlChange(event)
+#     scriptMain.OnControlChange(event)
 
 # def OnProgramChange(event):
-#     Fire.OnProgramChange(event)
+#     scriptMain.OnProgramChange(event)
 
 # def OnPitchBend(event):
-#     Fire.OnPitchBend(event)
+#     scriptMain.OnPitchBend(event)
 
 # def OnKeyPressure(event):
-#     Fire.OnKeyPressure(event)
+#     scriptMain.OnKeyPressure(event)
 
 # def OnChannelPressure(event):
-#     Fire.OnChannelPressure(event)
+#     scriptMain.OnChannelPressure(event)
 
 # def OnMidiOutMsg(event):
-#     Fire.OnMidiOutMsg(event)
+#     scriptMain.OnMidiOutMsg(event)
 
 def OnDirtyMixerTrack(track):
     scriptMain.OnDirtyMixerTrack(track)
 
 # def OnFirstConnect():
-#     Fire.OnFirstConnect()
+#     scriptMain.OnFirstConnect()
 
 # def OnWaitingForInput():
-#     Fire.OnWaitingForInput()
+#     scriptMain.OnWaitingForInput()
